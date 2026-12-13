@@ -1,3 +1,9 @@
+contractor (9.0.0) resolute; urgency=medium
+
+  * New upstream release.
+
+ -- Ryo Nakano <ryonakaknock3@gmail.com>  Sun, 13 Dec 2026 21:23:37 +0900
+
 contractor (0.3.5) focal; urgency=medium
 
   * Fix install path for DBus service
